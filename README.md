@@ -2,96 +2,80 @@
 
 # Auto5
 
-**Simple. Clean. Ready to use.**
+**สำหรับ Windows 64-bit** · แตกไฟล์แล้วเปิดใช้งานได้เลย
 
-![Windows x64](https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square) [![Latest version](https://img.shields.io/github/v/release/TitiphanPong/Auto5?style=flat-square&label=Version&color=222222&sort=date)](https://github.com/TitiphanPong/Auto5/releases/latest) ![Portable](https://img.shields.io/badge/Portable-Ready-238636?style=flat-square)
+[![เวอร์ชันล่าสุด](https://img.shields.io/github/v/release/TitiphanPong/Auto5?style=flat-square&label=Version&color=2563eb&sort=date)](https://github.com/TitiphanPong/Auto5/releases/latest) ![Windows x64](https://img.shields.io/badge/Windows-x64-334155?style=flat-square) ![Portable](https://img.shields.io/badge/Portable-Ready-0f766e?style=flat-square)
 
-ดาวน์โหลด Auto5 สำหรับ Windows พร้อมคู่มือเริ่มต้นใช้งานและวิธีอัปเดต
+<br>
 
-[![Download Auto5 Latest](https://img.shields.io/badge/Download-Auto5%20Latest-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TitiphanPong/Auto5/releases/latest)
+[![ดาวน์โหลด Auto5.zip สำหรับ Windows](https://img.shields.io/badge/Download%20Auto5-ZIP-2563eb?style=for-the-badge&logo=github&logoColor=white&labelColor=1e40af)](https://github.com/TitiphanPong/Auto5/releases/latest/download/Auto5.zip)
 
-[ดาวน์โหลดรุ่นล่าสุด](https://github.com/TitiphanPong/Auto5/releases/latest) · [ประวัติการอัปเดต](https://github.com/TitiphanPong/Auto5/releases)
+[รายละเอียดรุ่นล่าสุด](https://github.com/TitiphanPong/Auto5/releases/latest)　·　[ประวัติการอัปเดต](https://github.com/TitiphanPong/Auto5/releases)
 
 </div>
 
----
+## เริ่มใช้งานครั้งแรก
 
-## 📦 ข้อมูลโปรแกรม
+เตรียม **License Key** ที่ได้รับไว้สำหรับเปิดใช้งาน
 
-| รายการ | รายละเอียด |
-| --- | --- |
-| ชื่อโปรแกรม | Auto5 |
-| เวอร์ชันล่าสุด | [ดูเวอร์ชันและบันทึกการเปลี่ยนแปลง](https://github.com/TitiphanPong/Auto5/releases/latest) |
-| ระบบปฏิบัติการ | Windows 64-bit |
-| รูปแบบ | Portable · แตกไฟล์แล้วเปิดใช้งานได้เลย |
-| การเปิดใช้งาน | ใช้ License Key |
+1. **ดาวน์โหลด**  
+   กดปุ่มด้านบนหรือคลิก [ดาวน์โหลด Auto5.zip](https://github.com/TitiphanPong/Auto5/releases/latest/download/Auto5.zip) เพื่อรับโปรแกรมรุ่นล่าสุด
 
-## 🚀 เริ่มต้นใช้งาน
+2. **แตกไฟล์**  
+   คลิกขวาที่ `Auto5.zip` เลือก **Extract All (แยกทั้งหมด)** แล้วเลือกโฟลเดอร์ปลายทาง เช่น `Documents\Auto5`
 
-### 01 — ดาวน์โหลด
+3. **เปิดโปรแกรม**  
+   เข้าไปในโฟลเดอร์ที่แตกไฟล์แล้ว สำหรับรุ่น v1.1.11 ให้ดับเบิลคลิก `Automate.exe` เพียงไฟล์เดียว
 
-กด [Download Auto5 Latest](https://github.com/TitiphanPong/Auto5/releases/latest) แล้วเลื่อนไปที่ **Assets** เลือกไฟล์โปรแกรมที่ลงท้ายด้วย `.zip`
+4. **ยืนยันสิทธิ์**  
+   กรอก **License Key** แล้วทำตามขั้นตอนบนหน้าจอ
 
-> ข้าม **Source code (zip)** และ **Source code (tar.gz)** ได้เลย ส่วนไฟล์ `.sha256` ใช้ตรวจสอบความถูกต้องของไฟล์ที่ดาวน์โหลด
+> [!TIP]
+> หากต้องการเปิดจากหน้าจอ Desktop ให้สร้างทางลัดไปยังไฟล์โปรแกรมหลัก เก็บไฟล์ต้นฉบับและโฟลเดอร์ย่อยไว้ด้วยกัน
 
-### 02 — แตกไฟล์
+## อัปเดตจากเวอร์ชันเดิม
 
-คลิกขวาที่ไฟล์ ZIP เลือก **Extract All (แยกทั้งหมด)** แล้วเลือกโฟลเดอร์ปลายทาง เช่น `Documents\Auto5`
+1. ปิดโปรแกรมและสำรองไฟล์การตั้งค่า
+2. [ดาวน์โหลดรุ่นล่าสุด](https://github.com/TitiphanPong/Auto5/releases/latest/download/Auto5.zip) แล้วแตกไฟล์ลงใน **โฟลเดอร์ใหม่**
+3. เปิดโปรแกรมรุ่นใหม่และตรวจสอบการตั้งค่าก่อนใช้งาน
 
-### 03 — เปิดโปรแกรม
-
-เปิดโฟลเดอร์ที่แตกไฟล์แล้ว ดับเบิลคลิกไฟล์โปรแกรมหลัก เก็บไฟล์และโฟลเดอร์ย่อยทั้งหมดไว้ด้วยกัน
+## คำถามที่พบบ่อย
 
 <details>
-<summary>ใช้รุ่น v1.1.11 แล้วหาไฟล์เปิดโปรแกรมไม่เจอ?</summary>
+<summary><strong>กดดาวน์โหลดแล้วไม่ได้ไฟล์ ต้องทำอย่างไร?</strong></summary>
 
-ในรุ่นนี้ไฟล์หลักยังใช้ชื่อ `Automate.exe` ให้เปิดไฟล์นี้เพียงไฟล์เดียว
+เปิด [หน้ารุ่นล่าสุด](https://github.com/TitiphanPong/Auto5/releases/latest) แล้วเลือก **Assets → Auto5.zip** ส่วนไฟล์ `.sha256` ใช้ตรวจสอบความถูกต้องของไฟล์ดาวน์โหลด ข้ามรายการ **Source code** ได้เลย
 
 </details>
 
-### 04 — เปิดใช้งาน
+<details>
+<summary><strong>ต้องติดตั้งอะไรเพิ่มไหม?</strong></summary>
 
-กรอก **License Key** ที่ได้รับ แล้วทำตามขั้นตอนบนหน้าจอ
+ไม่ต้องติดตั้ง Python หรือฟอนต์เพิ่ม ให้แตกไฟล์ ZIP ทั้งหมดก่อนเปิดโปรแกรมทุกครั้งที่ดาวน์โหลดรุ่นใหม่
 
----
+</details>
 
-## 🔄 วิธีอัปเดตโปรแกรม
+<details>
+<summary><strong>อัปเดตแล้วใช้ License Key เดิมได้ไหม?</strong></summary>
 
-1. ปิด Auto5 เวอร์ชันเดิมและสำรองไฟล์การตั้งค่า
-2. [ดาวน์โหลดเวอร์ชันล่าสุด](https://github.com/TitiphanPong/Auto5/releases/latest)
-3. แตกไฟล์ทั้งหมดลงในโฟลเดอร์ใหม่
-4. เปิดโปรแกรมและตรวจสอบการตั้งค่าก่อนใช้งาน
+ใช้ได้บนเครื่องเดิม หากสิทธิ์ยังไม่หมดอายุและครอบคลุมเวอร์ชันใหม่
 
-> หากใช้เครื่องเดิม สามารถใช้ License Key เดิมได้ตามเงื่อนไขและระยะเวลาของสิทธิ์ที่ได้รับ
+</details>
 
-## 💬 คำถามที่พบบ่อย
+<details>
+<summary><strong>หากเปิดโปรแกรมไม่ได้ ติดต่อใคร?</strong></summary>
 
-**ต้องติดตั้งโปรแกรมเพิ่มเติมไหม?**
+ติดต่อผู้ให้บริการผ่านช่องทางที่ได้รับ License แจ้งเวอร์ชันโปรแกรมและแนบภาพหน้าจอที่แสดงปัญหา กรุณาปิดบัง License Key และข้อมูลส่วนตัวก่อนส่ง
 
-ไม่ต้องติดตั้ง Python หรือฟอนต์เพิ่มเติม
-
-**เปิดโปรแกรมจากไฟล์ ZIP ได้เลยไหม?**
-
-ให้แตกไฟล์ทั้งหมดก่อน เพื่อให้โปรแกรมเข้าถึงไฟล์ที่จำเป็นได้ครบ
-
-**อัปเดตแล้วต้องซื้อ License ใหม่ไหม?**
-
-หากสิทธิ์เดิมยังครอบคลุมเวอร์ชันใหม่และใช้งานบนเครื่องเดิม สามารถใช้ License Key เดิมได้
-
-**ถ้าพบปัญหาต้องทำอย่างไร?**
-
-ติดต่อผู้ให้บริการผ่านช่องทางที่ได้รับ License แจ้งเวอร์ชันโปรแกรมและแนบภาพหน้าจอปัญหา โดยปิดบัง License Key และข้อมูลส่วนตัวก่อนส่ง
+</details>
 
 ---
-
-## 🔐 สิทธิ์การใช้งาน
-
-กรุณาดาวน์โหลดจาก [ช่องทางอย่างเป็นทางการ](https://github.com/TitiphanPong/Auto5/releases) และใช้งานเฉพาะในสภาพแวดล้อมที่ได้รับอนุญาต ผู้ใช้งานต้องมี License ที่ถูกต้อง
-
-ประกาศลิขสิทธิ์ของไลบรารีและฟอนต์อยู่ในชุดไฟล์โปรแกรม
 
 <div align="center">
 
-**© 2026 Auto5. All rights reserved.**
+<sub>ใช้งานด้วย License ที่ถูกต้องและเฉพาะในสภาพแวดล้อมที่ได้รับอนุญาต</sub><br>
+<sub>ประกาศลิขสิทธิ์ของไลบรารีและฟอนต์อยู่ในชุดไฟล์โปรแกรม</sub>
+
+<sub>© 2026 Auto5. All rights reserved.</sub>
 
 </div>
