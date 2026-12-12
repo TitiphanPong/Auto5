@@ -1,16 +1,16 @@
-<div align="center">
+div align="center">
 
 # Auto5
 
 **Simple. Clean. Ready to use.**
 
-![Windows x64](https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square) [![Latest version](https://img.shields.io/github/v/release/TitiphanPong/auto5-downloads?style=flat-square&label=Version&color=222222&sort=date)](https://github.com/TitiphanPong/auto5-downloads/releases/latest) ![Portable](https://img.shields.io/badge/Portable-Ready-238636?style=flat-square)
+![Windows x64](https://img.shields.io/badge/Windows-x64-0078D4?style=flat-square) [![Latest version](https://img.shields.io/github/v/release/TitiphanPong/Auto5?style=flat-square&label=Version&color=222222&sort=date)](https://github.com/TitiphanPong/Auto5/releases/latest) ![Portable](https://img.shields.io/badge/Portable-Ready-238636?style=flat-square)
 
 ดาวน์โหลด Auto5 สำหรับ Windows พร้อมคู่มือเริ่มต้นใช้งานและวิธีอัปเดต
 
-[![Download Auto5 Latest](https://img.shields.io/badge/Download-Auto5%20Latest-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TitiphanPong/auto5-downloads/releases/latest)
+[![Download Auto5 Latest](https://img.shields.io/badge/Download-Auto5%20Latest-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/TitiphanPong/Auto5/releases/latest)
 
-[ดาวน์โหลดรุ่นล่าสุด](https://github.com/TitiphanPong/auto5-downloads/releases/latest) · [ประวัติการอัปเดต](https://github.com/TitiphanPong/auto5-downloads/releases)
+[ดาวน์โหลดรุ่นล่าสุด](https://github.com/TitiphanPong/Auto5/releases/latest) · [ประวัติการอัปเดต](https://github.com/TitiphanPong/Auto5/releases)
 
 </div>
 
@@ -21,7 +21,7 @@
 | รายการ | รายละเอียด |
 | --- | --- |
 | ชื่อโปรแกรม | Auto5 |
-| เวอร์ชันล่าสุด | [ดูเวอร์ชันและบันทึกการเปลี่ยนแปลง](https://github.com/TitiphanPong/auto5-downloads/releases/latest) |
+| เวอร์ชันล่าสุด | [ดูเวอร์ชันและบันทึกการเปลี่ยนแปลง](https://github.com/TitiphanPong/Auto5/releases/latest) |
 | ระบบปฏิบัติการ | Windows 64-bit |
 | รูปแบบ | Portable · แตกไฟล์แล้วเปิดใช้งานได้เลย |
 | การเปิดใช้งาน | ใช้ License Key |
@@ -30,7 +30,7 @@
 
 ### 01 — ดาวน์โหลด
 
-กด [Download Auto5 Latest](https://github.com/TitiphanPong/auto5-downloads/releases/latest) แล้วเลื่อนไปที่ **Assets** เลือกไฟล์โปรแกรมที่ลงท้ายด้วย `.zip`
+กด [Download Auto5 Latest](https://github.com/TitiphanPong/Auto5/releases/latest) แล้วเลื่อนไปที่ **Assets** เลือกไฟล์โปรแกรมที่ลงท้ายด้วย `.zip`
 
 > ข้าม **Source code (zip)** และ **Source code (tar.gz)** ได้เลย ส่วนไฟล์ `.sha256` ใช้ตรวจสอบความถูกต้องของไฟล์ที่ดาวน์โหลด
 
@@ -58,7 +58,7 @@
 ## 🔄 วิธีอัปเดตโปรแกรม
 
 1. ปิด Auto5 เวอร์ชันเดิมและสำรองไฟล์การตั้งค่า
-2. [ดาวน์โหลดเวอร์ชันล่าสุด](https://github.com/TitiphanPong/auto5-downloads/releases/latest)
+2. [ดาวน์โหลดเวอร์ชันล่าสุด](https://github.com/TitiphanPong/Auto5/releases/latest)
 3. แตกไฟล์ทั้งหมดลงในโฟลเดอร์ใหม่
 4. เปิดโปรแกรมและตรวจสอบการตั้งค่าก่อนใช้งาน
 
@@ -86,7 +86,7 @@
 
 ## 🔐 สิทธิ์การใช้งาน
 
-กรุณาดาวน์โหลดจาก [ช่องทางอย่างเป็นทางการ](https://github.com/TitiphanPong/auto5-downloads/releases) และใช้งานเฉพาะในสภาพแวดล้อมที่ได้รับอนุญาต ผู้ใช้งานต้องมี License ที่ถูกต้อง
+กรุณาดาวน์โหลดจาก [ช่องทางอย่างเป็นทางการ](https://github.com/TitiphanPong/Auto5/releases) และใช้งานเฉพาะในสภาพแวดล้อมที่ได้รับอนุญาต ผู้ใช้งานต้องมี License ที่ถูกต้อง
 
 ประกาศลิขสิทธิ์ของไลบรารีและฟอนต์อยู่ในชุดไฟล์โปรแกรม
 
